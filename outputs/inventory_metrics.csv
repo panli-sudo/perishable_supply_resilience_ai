@@ -1,0 +1,3 @@
+method,Stockout_rate_percent,Fill_rate_percent,Waste_rate_percent,Average_ending_inventory,Total_cost_proxy
+attention_ridge_plus_risk_aware_policy,0.8912655971479502,99.10873440285205,0.0,124.42857142857143,4076.6800000000003
+moving_average_plus_base_stock,1.4185977421271538,98.58140225787284,0.0,106.54407294832826,4973.62

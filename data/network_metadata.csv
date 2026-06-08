@@ -1,0 +1,8 @@
+store_id,region,service_priority,shelf_life_days,store_lead_time,dc_lead_time
+S00,Midwest,1.0,9,2,3
+S01,West,1.0,9,2,3
+S02,Midwest,1.0,9,2,3
+S03,West,1.15,9,2,3
+S04,West,1.0,9,2,3
+S05,Northeast,1.15,9,2,3
+S06,Midwest,1.0,9,2,3
